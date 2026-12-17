@@ -1,0 +1,16 @@
+# Godot 4 cache and generated Android build
+.godot/
+/android/
+
+# Local builds and release archives
+/build/
+/Moonpost*.zip
+
+# Editor and OS files
+.idea/
+.vs/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini
